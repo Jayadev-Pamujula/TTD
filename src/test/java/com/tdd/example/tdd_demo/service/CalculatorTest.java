@@ -59,5 +59,4 @@ public class CalculatorTest {
                 org.junit.jupiter.params.provider.Arguments.of("//;\n1\n\n2;\n\n 5 ", 8)
         );
     }
-
 }
